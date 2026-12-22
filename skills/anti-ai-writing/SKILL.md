@@ -132,11 +132,7 @@ Full detail, thresholds, and rewrites in `research/`.
 
 ## Running the checker
 
-The plugin runs `scripts/slop-check.py` automatically after every Write and Edit on `.md`, `.mdx`, `.txt`, and `.rst` files. To run it by hand:
-
-```sh
-echo '{"tool_input":{"file_path":"path/to/file.md"}}' | python3 scripts/slop-check.py
-```
+With the `ai-writing-rules` plugin installed, its checker runs after every Write and Edit on `.md`, `.mdx`, `.txt` and `.rst` files.
 
 Add `<!-- slop-check: off -->` to a file that quotes bad examples on purpose.
 
